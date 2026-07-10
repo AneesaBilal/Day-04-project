@@ -1,0 +1,17 @@
+-- Create users table
+CREATE TABLE users (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    full_name TEXT NOT NULL,
+    email TEXT UNIQUE NOT NULL,
+    age INT,
+    city TEXT
+);
+
+-- Insert 5 dummy records
+INSERT INTO users (full_name, email, age, city)
+VALUES
+('Aneesa Bilal', 'aneesa@example.com', 20, 'Multan'),
+('Ali Khan', 'ali@example.com', 22, 'Lahore'),
+('Sara Ahmed', 'sara@example.com', 21, 'Islamabad'),
+('Usman Malik', 'usman@example.com', 24, 'Karachi'),
+('Fatima Noor', 'fatima@example.com', 19, 'Faisalabad');
